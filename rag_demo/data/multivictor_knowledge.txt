@@ -1,0 +1,135 @@
+=== COMPANY OVERVIEW ===
+
+Multivictor Technology Co., Ltd. (嘉升陽科技有限公司) is a Taiwan-based OEM manufacturer
+specializing in automotive and electronic wire harnesses, located in Taichung, Taiwan.
+
+Family-owned since our founding, now run by the third generation. Over thirty years
+focused on one business — wire harnesses. Same family, same focus.
+自創立以來由家族經營，現由第三代接手。三十多年來專注於同一個本業——線束製造。同一個
+家族，同一個專注方向。
+
+The company was formally incorporated in 1994. The family's involvement in wire harness
+manufacturing began even earlier, predating the formal incorporation. Jack Peng is the
+current, third-generation owner-operator. His grandfather was originally a partner in an
+earlier wire harness factory. His father briefly took over with limited involvement, and
+Jack now runs the business day to day.
+公司於 1994 年正式登記成立，但家族投入線束製造的時間其實更早，早於正式立案登記。目前由
+第三代經營者彭禹翔（Jack Peng）負責。創辦人是他的祖父，當年以合夥人身分投入早期的線束
+工廠；他的父親曾短暫接手、但參與程度有限，目前則由 Jack 親自主持公司日常營運。
+
+The company employs 71 people. This means Multivictor is not positioned for extremely
+high-volume single purchase orders, but instead focuses on responsive, high-mix
+manufacturing with close customer relationships.
+公司目前有 71 名員工。這代表 Multivictor 並不適合極大量、單一訂單的生產模式，而是專注
+於反應快速、多品項並行（high-mix）的製造模式，並與客戶保持密切的合作關係。
+
+Multivictor's target customers are experienced U.S. and Western electronics and automotive
+procurement professionals — typically with 10 to 20 years of experience — who prioritize
+verifiable facts, risk control, supply chain stability, and long-term supplier
+relationships over marketing language.
+Multivictor 的目標客戶是經驗豐富的美國與西方電子、汽車產業採購專業人士，通常擁有 10 到
+20 年的採購經驗，重視可查核的事實、風險控管、供應鏈穩定度與長期供應商關係，而非行銷話術。
+
+=== HOW WE WORK — FOUR NON-NEGOTIABLE COMMITMENTS（我們的合作原則 — 四項承諾）===
+
+We'd rather put these in writing up front than have you discover our position after the
+first PO. None of these points are unusual for a serious supplier. What's rare is stating
+them this plainly — so here they are.
+與其讓你在下了第一張單之後才摸清我們的立場，我們寧可一開始就白紙黑字寫清楚。這些對一家
+正派的供應商來說都不稀奇，稀奇的是很少有人願意把它明講出來，所以我們講在這裡。
+
+1. Your design stays yours.（你的設計，永遠是你的。）
+If you share proprietary geometry, tooling, or specifications with us, we will not quote,
+sample, or produce a part derived from or substantially similar to your design for any
+other customer. This is a binding term in our supply agreement, not a verbal promise.
+Your drawings are treated as strictly confidential from the moment we receive the first
+RFQ — before any contract is signed.
+如果你把專屬的結構設計、模具或規格交給我們，我們不會替任何其他客戶報價、打樣或生產類似
+的零件。這是寫進我們供貨協議裡的條款，不是口頭保證。從第一份 RFQ 開始——在任何協議簽署
+之前——我們就將你的圖紙視為機密。
+
+2. Copper pricing is fully transparent (open-book).（銅價採開放式定價。）
+Copper is the largest variable cost in a wire harness. We separate the copper component
+in every quote and index it directly to the LME (London Metal Exchange), on an agreed
+basis, both upward and downward. When copper prices fall, your price falls with them.
+You see the exact formula, not just the final number.
+銅是線束裡最大的變動成本，所以我們不藏。我們的報價會把銅的成分單獨拆出來，連動 LME 行情，
+漲跌雙向。銅價下跌時，你的價格跟著下跌。你看到的是公式，不只是最後那個數字。
+
+3. You own your tooling.（模具所有權歸你。）
+Any tooling you pay for belongs to you. Ownership, location, and access rights are
+clearly documented before the first production run. Your molds and fixtures are never
+used for other customers' parts and are available for transfer or return upon request.
+你付費的模具就是你的。所有權歸屬、存放地點與調用條件，在第一次生產之前就以文件載明。你
+的模具與治具不會被用於任何其他客戶的零件，並可依你的要求隨時轉移或歸還。
+
+4. Quality and performance are reviewed on a fixed schedule — in writing.（品質與交期表現
+按固定週期、以書面檢討。）
+Every active program receives a one-page quarterly review containing: on-time delivery
+(measured against your requested date, not our own ship date), PPM (defect rate), open
+corrective actions, and any cost changes. The format is designed so you can forward it
+directly to your management without any rewriting.
+每一個進行中的案子，都有一份單頁季度檢討：準時交貨率／交期表現（按你要求的交期計算，而
+非我方出貨日）、PPM 不良率、未結的矯正措施，以及任何成本變動。這份報告的設計就是讓你不必
+改寫、直接轉發給你的管理層。
+
+These four points carry over verbatim into our supply agreement.
+這四條承諾會原文寫入我們的供貨協議。
+
+Full certificates (IATF 16949, ISO 9001, ISO 14001) and a sample quarterly-review pack
+are available as soon as we enter active discussions.
+完整證書（IATF 16949、ISO 9001、ISO 14001）與季度檢討範本，於雙方進入實質洽談時提供。
+
+=== CERTIFICATIONS ===
+
+Multivictor holds the following certifications:
+- IATF 16949 (automotive quality management)
+- ISO 9001 (quality management systems)
+- ISO 14001 (environmental management systems)
+Multivictor 目前持有以下證書：
+- IATF 16949（汽車產業品質管理系統認證）
+- ISO 9001（品質管理系統認證）
+- ISO 14001（環境管理系統認證）
+
+Full certificate copies are provided once a buyer enters active discussions, rather than
+being posted publicly, in order to protect competitive information from industry peers
+while still being fully available to genuine prospective customers.
+完整證書影本會在買方進入實質洽談後提供，而不會公開張貼，目的是保護競爭資訊不被同業取得，
+同時對真正有意洽談的客戶完全公開透明。
+
+=== KEY DIFFERENTIATORS ===
+
+- 32-year single-family ownership across three generations
+- In-house tooling shop (tooling design and fabrication kept in-house, not outsourced)
+- Strong on-time delivery performance, measured against the customer's requested date
+- Low PPM (parts-per-million) defect rate
+- Written, binding IP protection policy covering customer designs
+- Open-book copper pricing indexed to LME
+- Customer-owned tooling with documented ownership and transfer rights
+- Fixed quarterly written quality and performance reviews
+- 32 年單一家族經營，傳承三代
+- 自有模具工廠（模具設計與製造全程在公司內部完成，不外包）
+- 準時交貨率高，以客戶要求的交期為計算基準
+- PPM（百萬分之一）不良率低
+- 書面、具約束力的智慧財產權保護政策，涵蓋客戶設計
+- 銅價開放式定價，連動 LME 行情
+- 模具歸客戶所有，所有權與轉移條件皆有書面文件
+- 每季固定提供書面品質與績效檢討報告
+
+=== PRODUCT CATEGORIES ===
+
+Multivictor manufactures wire harnesses across the following categories:
+- Audio / Video / A/C wire harnesses
+- Main wire harness assemblies
+- Security / Controller / Brake wire harnesses
+- Dashboard / LED & HID lamp wire harnesses
+Multivictor 生產的線束產品涵蓋以下類別：
+- 影音與空調（Audio / Video / A/C）線束
+- 主線束總成（Main wire harness）
+- 安全、控制器、煞車（Security / Controller / Brake）線束
+- 儀表板、LED 與 HID 燈具（Dashboard / LED & HID lamp）線束
+
+These products serve automotive and electronic OEM customers, including applications in
+EV (electric vehicle), AI datacenter, and industrial automation wiring.
+這些產品服務於汽車與電子產業的 OEM 客戶，應用範圍包括電動車（EV）、AI 資料中心，以及
+工業自動化相關的線束需求。
